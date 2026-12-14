@@ -7,6 +7,29 @@
 </head>
 
 <body>
+	<form method="get">
+		<label for="name">Name: </label>
+		<input type="text" id="name" placeholder="Name">
+		<br>
+		<br>
+		<label for="phone">Phone Number: </label>
+		<input type="text" id="phone" placeholder="Phone Number">
+		<br>
+		<br>
+		<label for="address">Address</label>
+		<input type="text" id="address" placeholder="Address">
+		<br>
+		<label for="checkbox">Have you ever lived with a Dog before?</label>
+		<input type="checkbox" id="checkbox" name="dog">Yes 
+		<input type="checkbox" id="checkbox" name="dog">No
+		<br>
+		<select multiple id="multiselect">
+			<option>Labrador</option>
+			<option>German Shepherd</option>
+			<option>Siberian Husky</option>
+		</select>
+		<input type="submit" value="Submit" id="submit">
+	</form>
 	<!-- the entire body must be written by student -->
     <script type="text/javascript" src="./script.js">
 </script>
